@@ -14,8 +14,6 @@ This project develops an interpretable early warning system to predict employee 
 - Source: Kaggle  
   https://www.kaggle.com/pavansubhasht/ibm-hr-analytics-attrition-dataset
 
-⚠️ The dataset is not included due to licensing restrictions.
-
 ## Methods
 
 - Logistic Regression (class-weighted)
